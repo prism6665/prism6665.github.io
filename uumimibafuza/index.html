@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uu秘密_uu秘密资讯解读_uu秘密平台介绍</title>
+<meta name="description" content="uu秘密品牌官网，提供uu秘密平台介绍、uu秘密资讯解读、uu秘密功能说明与uu秘密使用指南，帮助用户了解uu秘密并找到合适入口。">
+<meta name="keywords" content="uu秘密,uu秘密资讯,uu秘密平台,uu秘密指南">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="uu秘密_uu秘密资讯解读_uu秘密平台介绍">
+<meta property="og:description" content="uu秘密品牌官网，提供uu秘密平台介绍、uu秘密资讯解读、uu秘密功能说明与uu秘密使用指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://uu-secret.example.com/">
+<style>
+:root{
+  --primary:#3b4fd8;
+  --primary-dark:#27319b;
+  --primary-light:#7f8ff0;
+  --accent:#16a8a0;
+  --accent-soft:#d9f4f2;
+  --ink:#1b2035;
+  --ink-soft:#4c5470;
+  --line:#dfe3f0;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,32,53,.08);
+  --shadow-hover:0 16px 42px rgba(39,49,155,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:99;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,246,251,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.35rem .2rem;border-radius:6px;
+  position:relative;transition:color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--primary-dark)}
+.main-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;
+  background:var(--primary);transform:scaleX(0);transform-origin:left;transition:transform .25s;
+}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{transform:scaleX(1)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.2s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  padding:3.4rem 0 3rem;
+  background:radial-gradient(1200px 500px at 82% -10%,var(--accent-soft),transparent 60%),
+             linear-gradient(180deg,#ffffff, var(--bg));
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#0d6f69;
+  font-size:.8rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;letter-spacing:.04em;
+}
+h1{font-size:clamp(1.9rem,4vw,2.85rem);line-height:1.28;margin:.9rem 0 1rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--primary-dark)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(59,79,216,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:linear-gradient(135deg,#e9ecfb,#d8f3f1);aspect-ratio:4/3;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.hero-tags span{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  font-size:.82rem;padding:.28rem .75rem;color:var(--ink-soft);
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;transition:box-shadow .25s,transform .25s}
+.stat:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.stat strong{display:block;font-size:1.35rem;color:var(--primary-dark)}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.2rem 0 .6rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.about-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.about-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c7cdf3}
+.about-card h3{margin:.2rem 0 .6rem;font-size:1.1rem}
+.about-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.about-card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8ecff,#dcf5f2);color:var(--primary-dark);
+  font-weight:800;font-size:1rem;margin-bottom:.9rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.tag-btn:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.tag-btn.active{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 6px 16px rgba(59,79,216,.25)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;min-width:14rem;flex:1;max-width:22rem}
+.search-box input{border:0;outline:0;background:transparent;font-size:.92rem;width:100%;color:var(--ink)}
+.search-box input:focus-visible{outline:2px solid var(--primary-light);outline-offset:2px;border-radius:6px}
+.search-count{font-size:.82rem;color:var(--ink-soft);white-space:nowrap}
+
+/* news cards */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;cursor:pointer}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.news-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e9ecfb}
+.news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.news-card:hover .thumb img{transform:scale(1.05)}
+.news-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.news-body .cat{font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:.05em}
+.news-body h3{font-size:1.04rem;margin:.35rem 0 .5rem;line-height:1.5}
+.news-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem}
+.card-actions{display:flex;align-items:center;gap:.7rem;margin-top:auto;flex-wrap:wrap}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f4fc;border:1px solid transparent;
+  color:var(--ink-soft);border-radius:999px;padding:.3rem .72rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.act-btn:hover{background:#e6eaff;color:var(--primary-dark)}
+.act-btn.liked{background:#ffe9ef;color:#c0245a;border-color:#ffc9d8}
+.act-btn.saved{background:#e6fbf8;color:#0d7f78;border-color:#b7ece6}
+.empty-state{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;position:relative;transition:.25s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step .num{font-size:.78rem;font-weight:800;color:#fff;background:var(--primary);width:28px;height:28px;border-radius:8px;display:grid;place-items:center;margin-bottom:.7rem}
+.step h3{font-size:1rem;margin:0 0 .45rem}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* quote strips */
+.highlight{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 60%,#2f6fd8);
+  color:#fff;border-radius:24px;padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;
+}
+.highlight h2{margin:.2rem 0 .8rem;font-size:clamp(1.4rem,2.5vw,1.9rem)}
+.highlight p{color:rgba(255,255,255,.86);margin:0 0 1.2rem;font-size:.95rem}
+.highlight .quote-metrics{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.metric{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1rem}
+.metric strong{display:block;font-size:1.3rem}
+.metric span{font-size:.8rem;color:rgba(255,255,255,.8)}
+.highlight .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.3)}
+.highlight .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q:focus-visible{outline:2px solid var(--primary-light);outline-offset:-2px}
+.faq-q .chev{transition:transform .25s;color:var(--primary);font-weight:800}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.panel h3{margin:.2rem 0 .8rem}
+.panel p{color:var(--ink-soft);font-size:.93rem}
+.form-row{display:grid;gap:.9rem;margin-top:1rem}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.35rem}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;font-size:.92rem;
+  font-family:inherit;background:#fbfcff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field textarea:focus{outline:0;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(127,143,240,.22)}
+.side-info{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.side-info li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--ink-soft)}
+.side-info .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:0 0 auto}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.75rem 1.25rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,24,44,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:80;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.7rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:.1rem 0 .7rem}
+.modal p{color:var(--ink-soft);font-size:.92rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:0 10px 24px rgba(59,79,216,.35);transition:.25s;z-index:70;
+}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+.to-top.show{display:grid}
+
+/* footer */
+.site-footer{background:#171c33;color:#c6cbe2;padding:3rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#9aa2c4}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#8189ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .highlight{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:1rem 5%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.65rem .3rem;font-size:.98rem}
+  .about-grid,.news-grid,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .highlight{padding:1.8rem 1.3rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .quote-metrics{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="uu秘密 首页">
+      <span class="logo-mark">uu</span>uu秘密
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#news">uu秘密资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">uu秘密 · 品牌官网</span>
+          <h1>uu秘密：把复杂的信息，整理成<em>清晰可用的答案</em></h1>
+          <p class="lead">uu秘密是一个专注于信息梳理与内容分享的中文平台。我们围绕uu秘密资讯、uu秘密功能说明与uu秘密使用指南持续更新内容，帮助访问者在更短时间内理解平台价值、找到合适的入口与操作路径。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#news">浏览最新uu秘密资讯</a>
+            <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+          </div>
+          <div class="hero-tags" aria-label="uu秘密关键词标签">
+            <span>uu秘密资讯</span>
+            <span>uu秘密平台</span>
+            <span>uu秘密指南</span>
+            <span>内容解读</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=70" alt="uu秘密团队在明亮的办公空间里整理信息并讨论内容方案" loading="eager" width="1200" height="900">
+        </div>
+      </div>
+      <div class="stats" aria-label="uu秘密平台数据概览">
+        <div class="stat"><strong>12,600+</strong><span>累计收录资讯条目</span></div>
+        <div class="stat"><strong>38</strong><span>细分内容栏目</span></div>
+        <div class="stat"><strong>96%</strong><span>读者反馈内容有帮助</span></div>
+        <div class="stat"><strong>7×12</strong><span>内容更新与答疑时段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About uu秘密</span>
+        <h2>关于uu秘密：以清晰为出发点的信息平台</h2>
+        <p>uu秘密相信，信息本身不缺数量，缺的是整理。我们不做冗长的堆砌，而是把每一则uu秘密资讯拆解成背景、要点与结论三层，让读者在阅读时就能形成判断。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="ico">01</div>
+          <h3>内容整理</h3>
+          <p>uu秘密编辑团队会定期梳理与平台相关的公开信息，按主题归档、标注更新时间，避免旧内容造成误解。每一条uu秘密资讯都经过来源核对与表述优化，方便读者快速定位关键信息。</p>
+        </article>
+        <article class="about-card">
+          <div class="ico">02</div>
+          <h3>功能说明</h3>
+          <p>针对uu秘密的常见使用场景，我们提供功能说明与操作路径，涵盖账号准备、内容检索、收藏管理等方面。说明文字采用平实语言，尽量减少术语，让新用户也能顺利上手。</p>
+        </article>
+        <article class="about-card">
+          <div class="ico">03</div>
+          <h3>持续答疑</h3>
+          <p>uu秘密设置了问题反馈通道，读者可以在页面下方提交疑问，编辑会在更新周期内整理成常见问题条目。我们更看重长期积累，而不是一次性回答。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">uu秘密资讯</span>
+        <h2>uu秘密资讯与内容解读</h2>
+        <p>以下内容按主题分类展示，可通过标签筛选或关键词搜索快速定位。点击卡片上的点赞或收藏按钮，可以获得即时状态反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-tags" id="filterTags" role="group" aria-label="uu秘密资讯标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="解读">内容解读</button>
+          <button class="tag-btn" data-tag="功能">功能说明</button>
+          <button class="tag-btn" data-tag="指南">使用指南</button>
+          <button class="tag-btn" data-tag="动态">平台动态</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="search-count">搜索</label>
+          <input id="searchInput" type="search" placeholder="输入uu秘密关键词，如：收藏、检索">
+          <span class="search-count" id="searchCount">共 6 条</span>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-tag="解读" data-title="如何读懂一条uu秘密资讯 背景 要点 结论">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="uu秘密资讯解读页面中的文字与笔记特写，用于说明信息梳理方法" loading="lazy" width="800" height="500">
+          </div>
+          <div class="news-body">
+            <span class="cat">内容解读</span>
+            <h3>如何读懂一条uu秘密资讯：背景、要点与结论</h3>
+            <p>uu秘密的资讯采用三层结构书写。先给背景，再列要点，最后落结论，读者可以按需跳读，不必从头读到尾，也减少了对关键信息的漏读。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">36</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="功能" data-title="uu秘密收藏功能 分类管理 跨设备查看">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=70" alt="手机屏幕展示uu秘密收藏功能的分类列表界面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="news-body">
+            <span class="cat">功能说明</span>
+            <h3>uu秘密收藏功能：把关注的条目收进自己的清单</h3>
+            <p>收藏之后，条目会进入个人清单，可以按主题分组，方便后续回看。对于需要长期跟踪的uu秘密资讯，这个功能比在浏览器里反复翻找更省时间。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">52</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="指南" data-title="新用户使用uu秘密的第一步账号准备 检索 标注">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="两位新用户正在一起查看uu秘密平台的使用指南" loading="lazy" width="800" height="500">
+          </div>
+          <div class="news-body">
+            <span class="cat">使用指南</span>
+            <h3>新用户使用uu秘密的第一步：账号准备与检索习惯</h3>
+            <p>建议先完成基础账号准备，再熟悉检索入口。uu秘密的搜索支持关键词组合，配合标签筛选，能明显缩小结果范围，减少无效浏览。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">28</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="动态" data-title="uu秘密平台栏目调整内容按场景分组">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="uu秘密平台栏目调整后的内容规划表格与笔" loading="lazy" width="800" height="500">
+          </div>
+          <div class="news-body">
+            <span class="cat">平台动态</span>
+            <h3>uu秘密平台栏目调整：内容按使用场景重新分组</h3>
+            <p>近期uu秘密对内容栏目做了重新划分，由原先的来源分类改为场景分类。阅读、检索、收藏三大场景独立成组，找内容时的判断路径更短，也更直观。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">41</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="解读" data-title="uu秘密资讯的更新机制 周期 审核 标注">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="uu秘密资讯更新机制说明，桌面上的日程与笔记" loading="lazy" width="800" height="500">
+          </div>
+          <div class="news-body">
+            <span class="cat">内容解读</span>
+            <h3>uu秘密资讯的更新机制：周期、审核与时间标注</h3>
+            <p>每条uu秘密资讯都会标注更新时间，超过周期未更新的条目会被标记为待复核。读者看到的时间标签，就是内容新鲜度的直接参考。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">33</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="指南" data-title="uu秘密内容安全与隐私保护 使用建议">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="uu秘密内容安全与隐私保护主题的锁形图标与界面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="news-body">
+            <span class="cat">使用指南</span>
+            <h3>uu秘密阅读时的隐私保护建议</h3>
+            <p>在公共设备上使用uu秘密时，建议退出账号并清理浏览记录；涉及个人信息的栏目，不要保存到公共收藏夹，避免被他人查看。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button">♥ 点赞 <span class="count">47</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-state" id="emptyState" hidden>没有找到匹配的uu秘密内容，换一个关键词试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">uu秘密使用指南</span>
+        <h2>四步开始使用uu秘密</h2>
+        <p>从准备到熟练，uu秘密的入门路径并不复杂。以下四步覆盖了大多数新用户最关心的问题。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>确认入口</h3>
+          <p>通过官方页面确认uu秘密入口，避免输入相似拼写造成误访。入口地址可在页面底部的联系信息中核对。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>完善基础设置</h3>
+          <p>完成基础信息设置后，阅读偏好会更准确。uu秘密会根据你的选择，优先展示相关栏目内容。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>掌握检索技巧</h3>
+          <p>用「主题词 + 场景词」组合搜索，例如收藏、检索、更新，再配合标签筛选，往往能翻两页就找到目标。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>建立回看习惯</h3>
+          <p>把重要条目加入收藏清单，每周固定回看一次。uu秘密的清单支持分组，长期使用后就是一份自己的资料库。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="highlight">
+        <div>
+          <span class="eyebrow" style="color:#9ff1e9">Why uu秘密</span>
+          <h2>选择uu秘密的三个理由</h2>
+          <p>第一，内容可追溯，每条资讯都有明确的更新时间与来源说明；第二，结构统一，阅读成本低，适合快速判断；第三，持续答疑，用户反馈会进入后续更新，而不是停留在表单里。</p>
+          <a class="btn btn-ghost" href="#contact">向uu秘密提交你的疑问</a>
+        </div>
+        <div class="quote-metrics">
+          <div class="metric"><strong>3 层</strong><span>背景 / 要点 / 结论</span></div>
+          <div class="metric"><strong>每周</strong><span>固定内容更新</span></div>
+          <div class="metric"><strong>48 小时</strong><span>常见问题整理周期</span></div>
+          <div class="metric"><strong>4 类</strong><span>内容场景分类</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">uu秘密常见问题</span>
+        <h2>关于uu秘密，读者最常问的问题</h2>
+        <p>点击问题即可展开回答。如果这里没有覆盖你的疑问，可以在页面底部的联系区留言。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">uu秘密是什么？<span class="chev">+</span></button>
+          <div class="faq-a"><p>uu秘密是一个以信息梳理为核心的中文内容平台，围绕资讯解读、功能说明与使用指南持续更新内容，帮助访问者更快理解与使用相关服务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">uu秘密的资讯为什么标注更新时间？<span class="chev">+</span></button>
+          <div class="faq-a"><p>信息会变化，时间标注是内容新鲜度的直接参考。uu秘密对超过更新周期的条目会进行复核，避免旧内容继续误导读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在uu秘密里收藏的条目会保存在哪里？<span class="chev">+</span></button>
+          <div class="faq-a"><p>收藏条目会进入你的个人清单，可按主题分组。建议在个人设备上使用并定期整理，公共设备上使用后请及时清理记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何联系uu秘密提交内容建议？<span class="chev">+</span></button>
+          <div class="faq-a"><p>页面底部提供了联系表单，填写主题与说明即可提交。编辑会定期查看，并把高频问题整理进常见问题栏目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">联系uu秘密</span>
+        <h2>与我们联系</h2>
+        <p>无论是内容纠错、功能建议还是合作咨询，都可以通过下面的方式与uu秘密团队取得联系。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="panel" id="contactForm" novalidate>
+          <h3>提交你的问题或建议</h3>
+          <p>请尽量描述清楚你遇到的问题或想了解的内容，便于我们更快定位。</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="cname">称呼</label>
+              <input id="cname" name="name" type="text" placeholder="如何称呼你">
+            </div>
+            <div class="field">
+              <label for="cemail">联系方式</label>
+              <input id="cemail" name="email" type="email" placeholder="邮箱，方便我们回复">
+            </div>
+            <div class="field">
+              <label for="cmsg">内容说明</label>
+              <textarea id="cmsg" name="message" rows="4" placeholder="例如：某个uu秘密栏目入口找不到"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交给uu秘密团队</button>
+          </div>
+        </form>
+        <aside class="panel">
+          <h3>其他联系与说明</h3>
+          <ul class="side-info">
+            <li><span class="dot"></span><span>内容纠错：发现uu秘密资讯表述有误，请注明具体页面与段落。</span></li>
+            <li><span class="dot"></span><span>功能建议：欢迎说明使用场景，我们会纳入版本规划参考。</span></li>
+            <li><span class="dot"></span><span>合作咨询：请写明机构名称与具体需求，便于对应同事跟进。</span></li>
+            <li><span class="dot"></span><span>答复周期：通常 2 个工作日内完成首次回复。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>uu秘密</h4>
+        <p>uu秘密是一个专注信息梳理与内容分享的中文平台。我们围绕uu秘密资讯、uu秘密功能说明与uu秘密使用指南持续输出内容，帮助读者更清晰地理解平台价值。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#news">uu秘密资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li><a href="#news">uu秘密资讯</a></li>
+          <li><a href="#news">uu秘密平台</a></li>
+          <li><a href="#guide">uu秘密指南</a></li>
+          <li><a href="#contact">uu秘密联系</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 uu秘密 品牌官网 · 内容仅供阅读参考</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已处理。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var grid = document.getElementById('newsGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var searchCount = document.getElementById('searchCount');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var currentTag = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = card.getAttribute('data-title') || '';
+      var text = card.textContent || '';
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var kw = keyword.trim().toLowerCase();
+      var matchKw = !kw || (title.toLowerCase().indexOf(kw) > -1) || (text.toLowerCase().indexOf(kw) > -1);
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    searchCount.textContent = '共 ' + visible + ' 条';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value;
+    applyFilter();
+  });
+
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      e.stopPropagation();
+      var countEl = likeBtn.querySelector('.count');
+      var num = parseInt(countEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        countEl.textContent = num - 1;
+        showToast('已取消点赞');
+      } else {
+        likeBtn.classList.add('liked');
+        countEl.textContent = num + 1;
+        showToast('感谢你的点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      e.stopPropagation();
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入uu秘密收藏清单');
+      }
+      return;
+    }
+    var card = e.target.closest('.news-card');
+    if(card){
+      var title = card.querySelector('h3').textContent;
+      showToast('正在阅读：' + title);
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  var contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var email = document.getElementById('cemail').value.trim();
+    var msg = document.getElementById('cmsg').value.trim();
+    if(!name || !email || !msg){
+      showToast('请完整填写称呼、联系方式与内容说明');
+      return;
+    }
+    openModal('已收到你的反馈', '感谢联系uu秘密。我们已记录你提交的内容，会在 2 个工作日内完成首次回复。');
+    contactForm.reset();
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://uu-secret.example.com/#website",
+      "url": "https://uu-secret.example.com/",
+      "name": "uu秘密",
+      "description": "uu秘密品牌官网，提供uu秘密平台介绍、uu秘密资讯解读、uu秘密功能说明与uu秘密使用指南。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://uu-secret.example.com/#organization",
+      "name": "uu秘密",
+      "url": "https://uu-secret.example.com/",
+      "description": "uu秘密是一个专注信息梳理与内容分享的中文平台。",
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://uu-secret.example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "uu秘密是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "uu秘密是一个以信息梳理为核心的中文内容平台，围绕资讯解读、功能说明与使用指南持续更新内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "uu秘密的资讯为什么标注更新时间？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "信息会变化，时间标注是内容新鲜度的直接参考，uu秘密会对超过更新周期的条目进行复核。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在uu秘密里收藏的条目会保存在哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "收藏条目会进入个人清单，可按主题分组，建议在个人设备上使用并定期整理。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何联系uu秘密提交内容建议？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以通过页面底部的联系表单提交主题与说明，编辑会定期查看并整理高频问题。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
