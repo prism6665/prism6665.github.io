@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精99一二_国精99一二品牌官网_国精99一二产品与影像</title>
+<meta name="description" content="国精99一二品牌官方网站，介绍国精99一二的产品体系、影像工厂、研发理念与使用体验，提供选购建议、常见问题与品牌资讯。">
+<meta name="keywords" content="国精99一二,国精99一二品牌,国精99一二产品,国精99一二影像">
+<meta property="og:title" content="国精99一二_国精99一二品牌官网">
+<meta property="og:description" content="国精99一二品牌官网：产品体系、影像工厂、研发理念与使用体验全解析。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#0e5c8a;
+    --brand-dark:#0a3f60;
+    --brand-light:#2f8fc4;
+    --accent:#e8a33d;
+    --accent-soft:#f6dcae;
+    --ink:#1b2b38;
+    --ink-soft:#4a5b6a;
+    --line:#d5e0e8;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --shadow:0 6px 24px rgba(14,92,138,.10);
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.75rem 0;
+  }
+  .logo{
+    font-size:1.3rem;font-weight:800;letter-spacing:.02em;
+    color:var(--brand-dark);white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  nav.main-nav ul{
+    list-style:none;display:flex;gap:1.25rem;margin:0;padding:0;flex-wrap:wrap;
+  }
+  nav.main-nav a{
+    font-size:.95rem;color:var(--ink-soft);font-weight:500;padding:.25rem 0;
+    border-bottom:2px solid transparent;
+  }
+  nav.main-nav a:hover,nav.main-nav a.active{
+    color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;
+  }
+  .burger{
+    display:none;background:none;border:1px solid var(--line);
+    border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--brand-dark);
+    font-size:1.1rem;line-height:1;
+  }
+  .nav-search{
+    display:flex;align-items:center;gap:.4rem;
+  }
+  .nav-search input{
+    width:11rem;padding:.45rem .7rem;border:1px solid var(--line);
+    border-radius:999px;font-size:.88rem;background:#fff;color:var(--ink);
+  }
+  .nav-search button{
+    border:none;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.45rem .9rem;font-size:.85rem;cursor:pointer;
+  }
+  .nav-search button:hover{background:var(--brand-dark);}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(circle at 82% 18%,rgba(232,163,61,.18),transparent 45%),
+      linear-gradient(135deg,#0a3f60 0%,#0e5c8a 55%,#2f8fc4 100%);
+    color:#fff;padding:4.2rem 0 3.6rem;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -8% -40% 60%;
+    width:60vw;height:60vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.12),transparent 70%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+    position:relative;z-index:1;
+  }
+  .hero h1{
+    font-size:clamp(1.7rem,4vw,2.7rem);margin:0 0 .9rem;line-height:1.3;
+    letter-spacing:.01em;
+  }
+  .hero p.lead{
+    font-size:1.02rem;color:#dcecf7;margin:0 0 1.4rem;max-width:36em;
+  }
+  .hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+  .hero-tags span{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.25rem .75rem;border-radius:999px;font-size:.82rem;
+  }
+  .btn-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+    font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+    text-align:center;
+  }
+  .btn-primary{background:var(--accent);color:#2b1c00;}
+  .btn-primary:hover{background:#f2b757;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+  .hero-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+    border-radius:var(--radius);padding:.6rem;box-shadow:0 18px 40px rgba(0,0,0,.25);
+  }
+  .hero-card img{border-radius:10px;}
+
+  /* sections */
+  section{padding:3.6rem 0;}
+  section.alt{background:#fff;}
+  .sec-head{max-width:46em;margin-bottom:2rem;}
+  .sec-head .kicker{
+    color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+    text-transform:uppercase;display:block;margin-bottom:.4rem;
+  }
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .7rem;color:var(--brand-dark);
+    line-height:1.35;
+  }
+  .sec-head p{margin:0;color:var(--ink-soft);}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  .stat-row{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem;
+  }
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:1rem .8rem;text-align:center;
+  }
+  .stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.82rem;color:var(--ink-soft);}
+
+  /* product filter */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  }
+  .filter-bar input{
+    flex:1 1 14rem;min-width:12rem;padding:.6rem .9rem;border:1px solid var(--line);
+    border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+  }
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .card-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 2px 10px rgba(14,92,138,.05);
+    transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+  .card-body .tag{
+    align-self:flex-start;font-size:.75rem;color:var(--brand);
+    background:#e8f2f9;border-radius:999px;padding:.15rem .7rem;margin-bottom:.55rem;
+  }
+  .card-body h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand-dark);}
+  .card-body p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .card-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-size:.85rem;}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.32rem .8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+  .icon-btn.liked{background:#fde8ea;border-color:#e88;color:#c0392b;}
+  .icon-btn.saved{background:#eaf6ef;border-color:#7fc49b;color:#1e7a4c;}
+  .empty-note{
+    grid-column:1/-1;text-align:center;color:var(--ink-soft);
+    padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* tech process */
+  .process{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;
+  }
+  .process-item{
+    background:#fff;border-left:4px solid var(--brand-light);border-radius:10px;
+    padding:1.2rem 1.2rem 1.3rem;box-shadow:0 2px 10px rgba(14,92,138,.05);
+  }
+  .process-item h3{margin:.2rem 0 .5rem;font-size:1.02rem;color:var(--brand-dark);}
+  .process-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+  .process-item .num{
+    font-size:1.5rem;font-weight:800;color:var(--accent-soft);line-height:1;
+  }
+
+  /* news */
+  .news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;}
+  .news-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;display:flex;flex-direction:column;
+  }
+  .news-item time{font-size:.8rem;color:var(--brand-light);font-weight:600;}
+  .news-item h3{margin:.4rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);}
+  .news-item p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .link-more{
+    background:none;border:none;color:var(--brand);font-weight:600;cursor:pointer;
+    padding:0;font-size:.88rem;text-align:left;
+  }
+  .link-more:hover{text-decoration:underline;}
+
+  /* faq */
+  .faq-list{display:grid;gap:.8rem;max-width:56rem;}
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1.2rem;transition:.2s;
+  }
+  details.faq[open]{border-color:var(--brand-light);box-shadow:var(--shadow);}
+  details.faq summary{
+    cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{
+    content:"＋";color:var(--brand-light);font-weight:700;transition:.2s;
+  }
+  details.faq[open] summary::after{content:"－";}
+  details.faq p{margin:.8rem 0 .2rem;color:var(--ink-soft);font-size:.93rem;}
+
+  /* cta */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+    color:#fff;border-radius:var(--radius);padding:2.4rem;text-align:center;
+  }
+  .cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.7rem);}
+  .cta-band p{margin:0 auto 1.4rem;max-width:40em;color:#d9eaf5;}
+  .copy-row{display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap;}
+
+  /* footer */
+  footer.site{
+    background:#0a2f47;color:#c9dbe7;padding:2.6rem 0 1.4rem;font-size:.9rem;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;
+  }
+  footer.site h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.45rem;}
+  footer.site a{color:#c9dbe7;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+    text-align:center;font-size:.82rem;color:#9fb9cb;
+  }
+
+  /* toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+    background:#123c55;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+    box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;
+    border-radius:50%;border:none;background:var(--brand);color:#fff;
+    font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;
+    box-shadow:var(--shadow);z-index:80;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand-dark);}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .about-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem;}
+    .nav-search input{width:8.5rem;}
+  }
+  @media (max-width:768px){
+    .burger{display:block;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 20px rgba(14,92,138,.12);
+      display:none;padding:.8rem 4vw 1.2rem;
+    }
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:.1rem;}
+    nav.main-nav li{border-bottom:1px solid var(--line);}
+    nav.main-nav li:last-child{border-bottom:none;}
+    nav.main-nav a{display:block;padding:.75rem 0;font-size:1rem;}
+    .nav-bar{position:relative;}
+    .nav-search{order:3;width:100%;margin-top:.6rem;justify-content:center;}
+    .nav-bar{flex-wrap:wrap;}
+    .nav-search input{width:70%;}
+    section{padding:2.6rem 0;}
+    .stat-row{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero{padding:3rem 0 2.6rem;}
+    .cta-band{padding:1.8rem 1.2rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">国精<span>99</span>一二</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#products">产品体系</a></li>
+        <li><a href="#craft">影像工艺</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系方式</a></li>
+      </ul>
+    </nav>
+    <form class="nav-search" id="navSearchForm" role="search" onsubmit="return false;">
+      <input type="search" id="navSearch" aria-label="站内搜索" placeholder="搜索产品与资讯">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>国精99一二：把细节做到可被看见的品牌</h1>
+      <p class="lead">国精99一二专注高品质制造与影像体验，围绕材料、工艺与服务构建完整体系，让每一次选择都清晰、可信、经得起推敲。</p>
+      <div class="hero-tags">
+        <span>材料严选</span>
+        <span>影像工坊</span>
+        <span>全国服务</span>
+        <span>长期陪伴</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#products">查看产品体系</a>
+        <a class="btn btn-ghost" href="#craft">了解影像工艺</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70"
+           alt="国精99一二品牌影像：精密工艺细节与工作台全景" width="900" height="600" loading="eager">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">About</span>
+      <h2>国精99一二的品牌理念与坚持</h2>
+      <p>国精99一二从创立之初就把"可验证"当作底线。我们把工艺标准写进流程，把服务承诺落到具体环节，用长期的稳定表现赢得信任。</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <h3>为什么叫"国精99一二"</h3>
+        <p>国精99一二这个名字，取自对品质的层层把关：九九道工序的严谨，一二分的克制。我们相信真正好的产品不需要夸张的辞藻，而是把每一处细节做到位，让使用者在日常里自然察觉。</p>
+        <p>国精99一二在材料筛选、结构设计、影像呈现和售后支持四个环节建立闭环。材料层面坚持批次留样与复检；结构层面坚持可拆解、可维护；影像层面坚持真实记录、不做过度修饰；服务层面坚持响应时限公开。</p>
+        <p>国精99一二的团队由工艺、影像与服务三组人员共同组成，每组都有明确的交付标准与复盘机制。这种组合让产品不仅好用，也更容易被理解。</p>
+        <div class="stat-row">
+          <div class="stat"><b>99+</b><span>道工序把控</span></div>
+          <div class="stat"><b>12</b><span>个服务节点</span></div>
+          <div class="stat"><b>7×24</b><span>在线响应</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70"
+             alt="国精99一二理念展示：工程师在检测台前核对工艺参数" width="900" height="700" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Products</span>
+      <h2>国精99一二产品体系</h2>
+      <p>国精99一二按使用场景划分产品线，覆盖基础款、进阶款与联名款。下面可以通过标签筛选或关键词搜索，快速找到适合你的那一款。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="产品筛选">
+      <input type="search" id="productSearch" placeholder="输入关键词筛选，如：材料、服务、影像" aria-label="产品关键词筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="series">系列</button>
+      <button class="chip" data-filter="material">材料</button>
+      <button class="chip" data-filter="image">影像</button>
+      <button class="chip" data-filter="service">服务</button>
+    </div>
+
+    <div class="card-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<section id="craft" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Craft</span>
+      <h2>影像工坊与工艺标准</h2>
+      <p>国精99一二的影像工坊承担记录、存档与展示三项任务。所有对外呈现的影像都来自真实工位，不做摆拍式的堆砌，力求把工艺的层次感还原出来。</p>
+    </div>
+    <div class="process">
+      <div class="process-item">
+        <div class="num">01</div>
+        <h3>材料筛选</h3>
+        <p>每批材料进入国精99一二体系前完成留样与复检，记录来源、批次与应用位置，任何异常都在入库前拦下。</p>
+      </div>
+      <div class="process-item">
+        <div class="num">02</div>
+        <h3>结构设计</h3>
+        <p>结构设计强调可拆解与可维护，减少一次性损耗。国精99一二的设计团队会为每个部件预留清晰的检修路径。</p>
+      </div>
+      <div class="process-item">
+        <div class="num">03</div>
+        <h3>影像记录</h3>
+        <p>工位影像由固定机位与移动机位配合完成，形成可回溯的档案。影像说明会标注拍摄场景与时间，保证信息可查。</p>
+      </div>
+      <div class="process-item">
+        <div class="num">04</div>
+        <h3>交付复核</h3>
+        <p>交付前由独立人员复核清单，确认外观、功能与配件完整。国精99一二把复核结果同步给用户，减少沟通成本。</p>
+      </div>
+      <div class="process-item">
+        <div class="num">05</div>
+        <h3>使用陪伴</h3>
+        <p>交付之后进入陪伴阶段，国精99一二提供指引、答疑与升级建议，让产品在长期使用中保持稳定状态。</p>
+      </div>
+      <div class="process-item">
+        <div class="num">06</div>
+        <h3>周期复盘</h3>
+        <p>每季度复盘一次问题清单，把高频反馈纳入下一轮改进。国精99一二相信进步来自持续的记录与对照。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">News</span>
+      <h2>国精99一二品牌资讯</h2>
+      <p>品牌动态、产品更新与使用建议，都在这里持续更新。点击"阅读摘要"可展开查看简要说明。</p>
+    </div>
+    <div class="news-list" id="newsList"></div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于国精99一二的常见问答</h2>
+      <p>整理了用户最常提出的问题。如果你还有其他疑问，可通过页面底部的方式联系我们。</p>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>与国精99一二保持联系</h2>
+      <p>想了解国精99一二的最新产品、影像档案或合作方式？把本站链接复制给朋友，或直接通过下方方式联系我们，我们会尽快回应。</p>
+      <div class="copy-row">
+        <button class="btn btn-primary" id="copyLink">复制本站链接</button>
+        <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国精99一二</h4>
+        <p>国精99一二品牌官方网站，提供产品体系、影像工坊、品牌资讯与常见问答等内容，帮助用户更清楚地了解国精99一二。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#products">产品体系</a></li>
+          <li><a href="#craft">影像工艺</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系合作</a></li>
+          <li><a href="#craft">工艺标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>工作时间：周一至周日 09:00-21:00</li>
+          <li>服务方式：在线咨询与预约回访</li>
+          <li>页面更新：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 国精99一二 保留所有权利 · 本站内容用于品牌展示与产品介绍</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国精99一二",
+  "alternateName":"国精99一二品牌",
+  "url":"https://www.guojing9912.example/",
+  "description":"国精99一二品牌官方网站，介绍产品体系、影像工坊、研发理念与使用体验。",
+  "foundingDate":"2016",
+  "areaServed":"CN",
+  "knowsAbout":["国精99一二产品","国精99一二影像","国精99一二工艺标准"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国精99一二",
+  "url":"https://www.guojing9912.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guojing9912.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 产品数据 */
+  var products = [
+    {id:'p1', cat:'series', tag:'系列', title:'国精99一二 · 基础系列', desc:'面向日常使用的入门系列，材料扎实、结构简洁，适合第一次接触国精99一二的用户。', img:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=70', alt:'国精99一二基础系列产品外观展示'},
+    {id:'p2', cat:'material', tag:'材料', title:'国精99一二 · 严选材料方案', desc:'每批材料留样复检，记录来源与批次，国精99一二把材料透明度作为基础承诺。', img:'https://images.unsplash.com/photo-1517999349371-c43520457b23?auto=format&fit=crop&w=700&q=70', alt:'国精99一二严选材料实物与检测记录'},
+    {id:'p3', cat:'image', tag:'影像', title:'国精99一二 · 影像工坊档案', desc:'固定机位与移动机位配合记录，形成可回溯的工艺影像档案，场景与时间均可查。', img:'https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=700&q=70', alt:'国精99一二影像工坊拍摄现场'},
+    {id:'p4', cat:'service', tag:'服务', title:'国精99一二 · 长期陪伴服务', desc:'从交付复核到使用指引，国精99一二以十二个服务节点覆盖整个使用周期。', img:'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70', alt:'国精99一二服务团队与用户沟通场景'},
+    {id:'p5', cat:'series', tag:'系列', title:'国精99一二 · 进阶系列', desc:'在基础系列上升级结构可维护性，配件更换更便捷，适合长期高频使用。', img:'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=700&q=70', alt:'国精99一二进阶系列结构与配件细节'},
+    {id:'p6', cat:'image', tag:'影像', title:'国精99一二 · 真实呈现原则', desc:'影像不做过度的视觉修饰，保留材料纹理与工艺痕迹，让所见即所得。', img:'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70', alt:'国精99一二影像真实呈现原则示意'},
+    {id:'p7', cat:'service', tag:'服务', title:'国精99一二 · 售后响应机制', desc:'公开响应时限与处理流程，国精99一二用可对照的标准减少沟通中的不确定。', img:'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=70', alt:'国精99一二售后响应与处理流程'},
+    {id:'p8', cat:'material', tag:'材料', title:'国精99一二 · 部件可拆解设计', desc:'为每个部件预留检修路径，降低整体报废风险，延续国精99一二的可持续思路。', img:'https://images.unsplash.com/photo-1581091215367-59ab6b5a9d24?auto=format&fit=crop&w=700&q=70', alt:'国精99一二部件可拆解设计示意'}
+  ];
+
+  var grid = document.getElementById('productGrid');
+  var searchInput = document.getElementById('productSearch');
+  var chips = document.querySelectorAll('.chip');
+  var activeFilter = 'all';
+
+  function likeCounts = {};
+
+  function renderProducts(){
+    var kw = searchInput.value.trim().toLowerCase();
+    grid.innerHTML = '';
+    var shown = 0;
+    products.forEach(function(p){
+      var matchFilter = (activeFilter === 'all') || (p.cat === activeFilter);
+      var matchKw = !kw || (p.title + p.desc + p.tag).toLowerCase().indexOf(kw) > -1;
+      if(!matchFilter || !matchKw) return;
+      shown++;
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy" width="700" height="440">' +
+        '<div class="card-body">' +
+          '<span class="tag">' + p.tag + '</span>' +
+          '<h3>' + p.title + '</h3>' +
+          '<p>' + p.desc + '</p>' +
+          '<div class="card-actions">' +
+            '<button class="icon-btn" data-like="' + p.id + '">👍 点赞 <b>0</b></button>' +
+            '<button class="icon-btn" data-save="' + p.id + '">☆ 收藏</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+    if(shown === 0){
+      var note = document.createElement('div');
+      note.className = 'empty-note';
+      note.textContent = '没有找到与"' + searchInput.value + '"相关的国精99一二内容，试试"材料""影像"或"服务"。';
+      grid.appendChild(note);
+    }
+  }
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.hasAttribute('data-like')){
+      var id = btn.getAttribute('data-like');
+      var b = btn.querySelector('b');
+      var cur = parseInt(b.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? cur + 1 : Math.max(0, cur - 1);
+      showToast(liked ? '已为这条国精99一二内容点赞' : '已取消点赞');
+    }
+    if(btn.hasAttribute('data-save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该内容' : '已取消收藏');
+    }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      renderProducts();
+    });
+  });
+
+  searchInput.addEventListener('input', renderProducts);
+
+  /* 顶部搜索联动 */
+  var navSearch = document.getElementById('navSearch');
+  document.getElementById('navSearchForm').addEventListener('submit', function(){
+    var q = navSearch.value.trim();
+    if(!q){ showToast('请输入要搜索的关键词'); return; }
+    var target = document.getElementById('products');
+    searchInput.value = q;
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-filter') === 'all'); });
+    renderProducts();
+    target.scrollIntoView({behavior:'smooth'});
+    showToast('已在产品体系中筛选"' + q + '"');
+  });
+
+  /* 资讯数据 */
+  var news = [
+    {date:'2026-12-01', title:'国精99一二完成新一轮材料复检', summary:'本轮复检覆盖多批次材料，国精99一二同步更新了留样记录与追溯编号，方便用户按批次查询。', img:'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=70', alt:'国精99一二材料复检现场'},
+    {date:'2026-11-18', title:'国精99一二影像工坊新增固定机位', summary:'新增机位用于记录关键工序，影像档案的可回溯性进一步提升，国精99一二的工艺展示也更完整。', img:'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70', alt:'国精99一二影像工坊机位布置'},
+    {date:'2026-11-05', title:'国精99一二服务节点公开更新', summary:'十二个服务节点新增在线预约回访，响应时限同步公示，国精99一二把服务标准摆在台面上。', img:'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70', alt:'国精99一二服务团队在线沟通'} ,
+    {date:'2026-10-22', title:'国精99一二进阶系列结构优化说明', summary:'进阶系列在可拆解与可维护上做了进一步优化，配件更换路径更清晰，长期使用成本更可控。', img:'https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=700&q=70', alt:'国精99一二进阶系列结构优化对比'},
+    {date:'2026-10-09', title:'国精99一二影像真实呈现原则发布', summary:'明确影像不做过度的视觉修饰，保留材料纹理与工艺痕迹，国精99一二希望所见即所得。', img:'https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=700&q=70', alt:'国精99一二影像真实呈现原则'},
+    {date:'2026-09-26', title:'国精99一二季度复盘要点回顾', summary:'本次复盘汇总了阶段内的用户反馈，国精99一二已将其纳入下一轮改进清单，并公开了处理进度。', img:'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70', alt:'国精99一二季度复盘会议场景'}
+  ];
+
+  var newsList = document.getElementById('newsList');
+  news.forEach(function(n, idx){
+    var art = document.createElement('article');
+    art.className = 'news-item';
+    art.innerHTML =
+      '<time datetime="' + n.date + '">' + n.date + '</time>' +
+      '<h3>' + n.title + '</h3>' +
+      '<p>' + n.summary + '</p>' +
+      '<button class="link-more" data-news="' + idx + '">阅读摘要 ›</button>';
+    newsList.appendChild(art);
+  });
+  newsList.addEventListener('click', function(e){
+    var b = e.target.closest('.link-more');
+    if(!b) return;
+    var i = parseInt(b.getAttribute('data-news'), 10);
+    var n = news[i];
+    showToast('《' + n.title + '》：' + n.summary.slice(0, 26) + '…');
+  });
+
+  /* FAQ */
+  var faqs = [
+    {q:'国精99一二的产品如何保证批次可追溯？', a:'国精99一二对每批材料执行留样与复检，并分配批次编号。用户可通过批次编号查询对应的记录，影像档案同样会标注拍摄场景与时间。'},
+    {q:'国精99一二的影像内容为什么强调"真实呈现"？', a:'国精99一二认为过度的视觉修饰会掩盖材料与工艺的真实状态。因此影像更注重纹理、结构与细节的可辨识度，帮助用户在选购前获得准确预期。'},
+    {q:'国精99一二的服务节点具体包括哪些环节？', a:'服务节点覆盖预约、确认、交付复核、使用指引、回访与升级建议等环节，共十二个节点。国精99一二将各节点的响应时限公开，便于对照。'},
+    {q:'国精99一二的产品是否支持部件维护？', a:'支持。国精99一二的结构设计预留检修路径，常见部件可按说明进行维护或更换，减少整体弃置带来的损耗。'},
+    {q:'如何与国精99一二取得联系？', a:'可通过页面底部的说明了解服务时间与在线咨询方式。国精99一二在收到咨询后按公开时限回应，并提供预约回访选项。'}
+  ];
+  var faqList = document.getElementById('faqList');
+  faqs.forEach(function(f, i){
+    var d = document.createElement('details');
+    d.className = 'faq';
+    d.innerHTML = '<summary>' + f.q + '</summary><p>' + f.a + '</p>';
+    if(i === 0) d.open = true;
+    faqList.appendChild(d);
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        showToast('本站链接已复制到剪贴板');
+      }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'国精99一二', text:'国精99一二品牌官方网站', url:window.location.href})
+        .catch(function(){});
+    } else {
+      showToast('请复制链接后分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('nav.main-nav a');
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    document.querySelectorAll('section[id]').forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight);
+  highlight();
+
+  renderProducts();
+  highlight();
+})();
+</script>
+</body>
+</html>
